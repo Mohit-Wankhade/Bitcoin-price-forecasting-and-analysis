@@ -1,0 +1,26 @@
+data:
+  bitcoin_path: data/sample_bitcoin.csv
+  tweets_path: data/sample_tweets.csv
+
+features:
+  price_features:
+    - Open
+    - High
+    - Low
+    - Close
+    - Volume
+    - Market Cap
+  engineered_features:
+    - open_close
+    - low_high
+    - is_quarter_end
+
+lstm:
+  sequence_length: 30
+  train_size: 0.80
+  epochs: 20
+  batch_size: 16
+
+sentiment:
+  positive_threshold: 0.05
+  negative_threshold: -0.05

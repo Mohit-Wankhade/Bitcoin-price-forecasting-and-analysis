@@ -1,0 +1,16 @@
+tweet,cleaned_tweet,polarity,subjectivity,sentiment
+"Bitcoin looks strong after the recent recovery, but volatility is still high.","Bitcoin looks strong after the recent recovery, but volatility is still high.",0.1977777777777778,0.5077777777777778,positive
+The market feels uncertain today and crypto traders are cautious.,The market feels uncertain today and crypto traders are cautious.,0.0,0.0,neutral
+"BTC support level is holding for now, waiting for confirmation.","BTC support level is holding for now, waiting for confirmation.",0.0,0.0,neutral
+Bitcoin price dropped suddenly; risk management is important.,Bitcoin price dropped suddenly risk management is important.,0.2,0.75,positive
+Long term crypto adoption still looks promising despite short term noise.,Long term crypto adoption still looks promising despite short term noise.,0.05000000000000001,0.39999999999999997,positive
+Fear in the market is rising after another sharp correction.,Fear in the market is rising after another sharp correction.,-0.125,0.75,negative
+Bitcoin volume increased today and momentum may improve.,Bitcoin volume increased today and momentum may improve.,0.0,0.0,neutral
+"The chart is sideways, no clear breakout yet.","The chart is sideways, no clear breakout yet.",-0.049999999999999996,0.3833333333333333,neutral
+BTC bounced from the recent low but resistance is nearby.,BTC bounced from the recent low but resistance is nearby.,0.0,0.275,neutral
+Crypto sentiment is mixed as investors wait for macro news.,Crypto sentiment is mixed as investors wait for macro news.,0.0,0.25,neutral
+Bitcoin has regained some confidence after the weekend selloff.,Bitcoin has regained some confidence after the weekend selloff.,0.0,0.0,neutral
+The current trend looks weak and buyers are not aggressive.,The current trend looks weak and buyers are not aggressive.,-0.1875,0.5125,negative
+Market cap recovered slightly while trading volume remained unstable.,Market cap recovered slightly while trading volume remained unstable.,-0.16666666666666666,0.16666666666666666,negative
+"BTC volatility is high, so predictions should be treated carefully.","BTC volatility is high, so predictions should be treated carefully.",0.03,0.77,neutral
+Overall sentiment is neutral until the next major breakout.,Overall sentiment is neutral until the next major breakout.,0.020833333333333332,0.16666666666666666,neutral
